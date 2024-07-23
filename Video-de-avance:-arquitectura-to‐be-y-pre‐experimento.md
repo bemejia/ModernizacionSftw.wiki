@@ -1,1 +1,2 @@
-Video de avance: arquitectura to-be y pre-experimento
+[Video de avance: arquitectura to-be y pre-experimento]
+(https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EbaorEM3FMdLo3zx9eALRWQBLRvM6tFcwMUPPtfLFBsnIg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vydu6S)
